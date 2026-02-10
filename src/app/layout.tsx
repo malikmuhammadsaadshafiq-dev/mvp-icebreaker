@@ -1,0 +1,1 @@
+import'./globals.css';export const metadata={title:'IceBreaker'};export default function L({children}:{children:React.ReactNode}){return<html><body className='bg-[#FFFEF0] text-black min-h-screen'>{children}</body></html>}
